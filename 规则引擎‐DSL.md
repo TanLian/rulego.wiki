@@ -11,7 +11,7 @@ b = 1.1; // 浮点型变量
 c = true; // bool型变量
 d = "hello world"; // string型变量
 e = ["hello", "world", 100, 101, 102.1]; // slice，各个元素可以是不同类型
-f = = {"name":"leo", "age":20}; // map，k、v可以是不同类型
+f = {"name":"leo", "age":20}; // map，k、v可以是不同类型
 ```
 
 ## if/else
