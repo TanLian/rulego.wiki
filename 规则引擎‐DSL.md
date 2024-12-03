@@ -47,13 +47,10 @@ if a > 20 {
 a = 10;
 switch a {
 case 1:
-    println("111");
     a++;
 case 10:
-    println("hhhh");
     a += 10;
 default:
-    println("dddd");
     a += 5;
 }
 println(a);
@@ -63,6 +60,47 @@ println(a);
 示例：
 ```go
 for i = 0; i <= 10; i++ {
- println(i);
+    if i == 3 {
+        continue;
+    }
+    println(i);
 }
+```
+
+## map
+示例：
+```go
+// 定义并初始化
+m = {"a":3};
+
+// insert
+m["b"] = 2;
+
+// update
+m["a"] += 2;
+m["b"] += 2;
+println(m);
+
+// 查询一个不存在的key的value
+d = m["c"];
+println("d:", d);
+
+// 判断key是否存在
+println("contains: ", m.ContainsKey("e"));
+println("contains: ", m.ContainsKey("a"));
+
+// 删除key
+m.Remove("b");
+println(m);
+```
+
+## slice
+```go
+// 定义及初始化
+a = [0;10]; // 长度为10，且每个元素都是0
+a[1] = 1; // update
+println(a);
+
+b = [1,2,3];
+println(b);
 ```
